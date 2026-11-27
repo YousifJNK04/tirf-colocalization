@@ -11,7 +11,7 @@ Two-colour single-molecule experiments ask how many molecules carry both labels.
 3. **Bayesian colocalization:** each candidate pair gets a posterior P(coloc) that compares a Rayleigh model of registration error with a Poisson model of chance proximity at the measured spot density. The pipeline runs two error models, one with σ from the bead residuals and one with σ adapted to the sample.
 4. **Distance-based metrics** with an empirical null from shifted images, plus figures and a text report.
 
-This was my first single-molecule analysis tool in the Gradinaru Lab. Its colocalization model was later carried into [PyGLIMPSE](https://github.com/OWNER/PyGLIMPSE), which adds traces, photophysics and the full smFRET correction chain.
+This was my first single-molecule analysis tool in the Gradinaru Lab. Its colocalization model was later carried into [PyGLIMPSE](https://github.com/YousifJNK04/PyGLIMPSE), which adds traces, photophysics and the full smFRET correction chain.
 
 ![example](docs/example_summary_synthetic.png)
 *Pipeline output on a simulated dataset (120 molecules, 70% truly colocalized).*
