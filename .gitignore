@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tif
+*.tiff
+*.fits
+validation_output/
+val_*/
