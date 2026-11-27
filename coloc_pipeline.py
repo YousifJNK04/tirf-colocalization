@@ -1141,17 +1141,17 @@ ANALYSIS SUMMARY
 {'='*70}
 
 BEAD CALIBRATION:
-  • Channel A: {results['beads']['num_spots_A']} beads detected
-  • Channel B: {results['beads']['num_spots_B']} beads detected
-  • Matched pairs: {results['beads']['num_matched_pairs']} ({results['beads'].get('inlier_fraction', 0)*100:.1f}% inliers)
-  • Registration accuracy: {results['beads']['residuals']['mean']:.3f} ± {results['beads']['residuals']['std']:.3f} px
-  • Rayleigh σ: {sigma_beads:.3f} px
+  - Channel A: {results['beads']['num_spots_A']} beads detected
+  - Channel B: {results['beads']['num_spots_B']} beads detected
+  - Matched pairs: {results['beads']['num_matched_pairs']} ({results['beads'].get('inlier_fraction', 0)*100:.1f}% inliers)
+  - Registration accuracy: {results['beads']['residuals']['mean']:.3f} ± {results['beads']['residuals']['std']:.3f} px
+  - Rayleigh σ: {sigma_beads:.3f} px
 
 BIOLOGICAL DATA:
-  • Channel A: {results['biology']['num_spots_A']} spots
-  • Channel B: {results['biology']['num_spots_B']} spots
-  • Candidate pairs: {results['biology']['num_candidate_pairs']}
-  • Random density: {results['biology']['random_density']:.6f} spots/px²
+  - Channel A: {results['biology']['num_spots_A']} spots
+  - Channel B: {results['biology']['num_spots_B']} spots
+  - Candidate pairs: {results['biology']['num_candidate_pairs']}
+  - Random density: {results['biology']['random_density']:.6f} spots/px²
 
 COLOCALIZATION MODELS:
   Bead-based (σ={sigma_beads:.3f} px):
